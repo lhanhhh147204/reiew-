@@ -1,0 +1,268 @@
+# ============================================================
+# config/sources.yaml
+# Cấu hình nguồn dữ liệu Travel Crawler v5.0
+# ============================================================
+
+sources:
+
+  # ── Phase 0 — Nhóm A ─────────────────────────────────────
+  travel_com_vn:
+    phase: 0
+    group: A
+    type: xhr
+    enabled: true
+    priority: 1
+    pages: 50
+    delay_range: [1.5, 3.0]
+    need_captcha: false
+    session_reset_after: 100
+
+  # ── Phase 1 — Nhóm A ─────────────────────────────────────
+  traveloka:
+    phase: 1
+    group: A
+    type: xhr
+    enabled: true
+    priority: 2
+    pages: 30
+    delay_range: [2.0, 4.0]
+    need_captcha: false
+    session_reset_after: 80
+
+  mytour:
+    phase: 1
+    group: A
+    type: xhr
+    enabled: true
+    priority: 3
+    pages: 30
+    delay_range: [2.0, 4.0]
+    need_captcha: false
+    session_reset_after: 80
+
+  ivivu:
+    phase: 1
+    group: A
+    type: xhr
+    enabled: true
+    priority: 4
+    pages: 30
+    delay_range: [2.0, 4.0]
+    need_captcha: false
+    session_reset_after: 80
+
+  vntrip:
+    phase: 1
+    group: A
+    type: xhr
+    enabled: true
+    priority: 5
+    pages: 30
+    delay_range: [2.0, 4.0]
+    need_captcha: false
+    session_reset_after: 80
+
+  gotadi:
+    phase: 1
+    group: A
+    type: xhr
+    enabled: true
+    priority: 6
+    pages: 30
+    delay_range: [2.0, 4.0]
+    need_captcha: false
+    session_reset_after: 80
+
+  chudu24:
+    phase: 1
+    group: A
+    type: xhr
+    enabled: true
+    priority: 7
+    pages: 30
+    delay_range: [2.0, 4.0]
+    need_captcha: false
+    session_reset_after: 80
+
+  # ── Phase 2 — Nhóm B ─────────────────────────────────────
+  vietnambooking:
+    phase: 2
+    group: B
+    type: html
+    enabled: true
+    priority: 8
+    pages: 20
+    delay_range: [2.0, 4.5]
+    need_captcha: true
+    session_reset_after: 60
+
+  dulichvietnam:
+    phase: 2
+    group: B
+    type: html
+    enabled: true
+    priority: 9
+    pages: 20
+    delay_range: [2.0, 4.5]
+    need_captcha: true
+    session_reset_after: 60
+
+  tourde:
+    phase: 2
+    group: B
+    type: html
+    enabled: true
+    priority: 10
+    pages: 20
+    delay_range: [2.0, 4.0]
+    need_captcha: true
+    session_reset_after: 70
+
+  foody:
+    phase: 2
+    group: B
+    type: html
+    enabled: true
+    priority: 11
+    pages: 20
+    delay_range: [2.5, 5.0]
+    need_captcha: true
+    session_reset_after: 50
+
+  diadiem:
+    phase: 2
+    group: B
+    type: html
+    enabled: true
+    priority: 12
+    pages: 20
+    delay_range: [2.0, 4.0]
+    need_captcha: true
+    session_reset_after: 65
+
+  saigontourist:
+    phase: 2
+    group: B
+    type: html
+    enabled: true
+    priority: 13
+    pages: 20
+    delay_range: [2.0, 4.0]
+    need_captcha: true
+    session_reset_after: 70
+
+  vietnamtourism:
+    phase: 2
+    group: B
+    type: html
+    enabled: true
+    priority: 14
+    pages: 20
+    delay_range: [2.0, 4.0]
+    need_captcha: false
+    session_reset_after: 80
+
+  # ── Phase 3 — Nhóm C ─────────────────────────────────────
+  agoda:
+    phase: 3
+    group: C
+    type: hybrid
+    enabled: true
+    priority: 15
+    pages: 15
+    delay_range: [3.0, 6.0]
+    need_captcha: true
+    session_reset_after: 30
+    use_mobile_ua: true
+    cookie_file: "agoda_cookies.json"
+    start_urls:
+      - "https://www.agoda.com/vi-vn/country/vietnam.html"
+      - "https://www.agoda.com/vi-vn/city/hanoi-vn.html"
+      - "https://www.agoda.com/vi-vn/city/ho-chi-minh-city-vn.html"
+      - "https://www.agoda.com/vi-vn/city/da-nang-vn.html"
+
+  booking:
+    phase: 3
+    group: C
+    type: hybrid
+    enabled: true
+    priority: 16
+    pages: 15
+    delay_range: [4.0, 8.0]
+    need_captcha: true
+    session_reset_after: 20
+    use_mobile_ua: false
+    cookie_file: "booking_cookies.json"
+    start_urls:
+      - "https://www.booking.com/searchresults.vi.html?dest_id=192&dest_type=country"
+      - "https://www.booking.com/searchresults.vi.html?dest_id=-3730078&dest_type=city"
+      - "https://www.booking.com/searchresults.vi.html?dest_id=-3730079&dest_type=city"
+
+  klook:
+    phase: 3
+    group: C
+    type: hybrid
+    enabled: true
+    priority: 17
+    pages: 15
+    delay_range: [3.0, 6.0]
+    need_captcha: true
+    session_reset_after: 35
+    use_mobile_ua: true
+    cookie_file: "klook_cookies.json"
+    start_urls:
+      - "https://www.klook.com/vi/vietnam"
+      - "https://www.klook.com/vi/city/1-hanoi-things-to-do"
+      - "https://www.klook.com/vi/city/2-ho-chi-minh-city-things-to-do"
+
+  cungcau:
+    phase: 3
+    group: C
+    type: hybrid
+    enabled: true
+    priority: 18
+    pages: 15
+    delay_range: [2.5, 5.0]
+    need_captcha: true
+    session_reset_after: 30
+    use_mobile_ua: false
+    cookie_file: "cungcau_cookies.json"
+    start_urls:
+      - "https://cungcau.vn/khach-san"
+      - "https://cungcau.vn/resort"
+      - "https://cungcau.vn/homestay"
+
+  review_ivivu:
+    phase: 3
+    group: C
+    type: hybrid
+    enabled: true
+    priority: 19
+    pages: 15
+    delay_range: [2.5, 5.0]
+    need_captcha: true
+    session_reset_after: 35
+    use_mobile_ua: false
+    cookie_file: "review_ivivu_cookies.json"
+    start_urls:
+      - "https://review.ivivu.com/khach-san"
+      - "https://review.ivivu.com/resort"
+      - "https://review.ivivu.com/homestay"
+
+  tripadvisor:
+    phase: 3
+    group: C
+    type: hybrid
+    enabled: true
+    priority: 20
+    pages: 15
+    delay_range: [5.0, 10.0]
+    need_captcha: true
+    session_reset_after: 25
+    use_mobile_ua: true
+    cookie_file: "tripadvisor_cookies.json"
+    start_urls:
+      - "https://www.tripadvisor.com/Hotels-g293921-Vietnam-Hotels.html"
+      - "https://www.tripadvisor.com/Hotels-g293924-Hanoi-Hotels.html"
+      - "https://www.tripadvisor.com/Hotels-g293925-Ho_Chi_Minh_City-Hotels.html"
+      - "https://www.tripadvisor.com/Hotels-g298085-Da_Nang-Hotels.html"

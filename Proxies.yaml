@@ -1,0 +1,46 @@
+# ==============================================================
+# DANH SÁCH 30 ROTATING PROXIES
+# Format: host:port:username:password
+# ==============================================================
+# HƯỚNG DẪN: Thay các giá trị bên dưới bằng proxy thật của bạn
+# Lấy từ màn hình "Đơn hàng Proxy Xoay" trên dashboard
+# ==============================================================
+
+rotating_proxies:
+  - "180.93.1.107:1080:tessamart02914:mdi0ndg2ndey"
+  - "180.93.1.107:1080:stellanels6070:mdi0ndg2ndey"
+  - "180.93.1.107:1080:helenhall707:mdi0ndg2ndey"
+  - "180.93.1.107:1080:alphahall444:mdi0ndg2ndey"
+  - "180.93.1.107:1080:beatricejack555:mdi0ndg2ndey"
+  - "180.93.1.107:1080:papaande563:mdi0ndg2ndey"
+  - "180.93.1.107:1080:hotelyoun094:mdi0ndg2ndey"
+  - "180.93.1.107:1080:deltascot50642:mdi0ndg2ndey"
+  - "180.93.1.107:1080:mikegree43200:mdi0ndg2ndey"
+  - "180.93.1.107:1080:lunathom9668:mdi0ndg2ndey"
+  - "180.93.1.107:1080:romeowalk7254:mdi0ndg2ndey"
+  - "180.93.1.107:1080:whiskeymill9930:mdi0ndg2ndey"
+  - "180.93.1.107:1080:deltamitc8736:mdi0ndg2ndey"
+  - "180.93.1.107:1080:charliescot498:mdi0ndg2ndey"
+  - "180.93.1.107:1080:umanels674:mdi0ndg2ndey"
+  - "180.93.1.107:1080:nadiawalk493:mdi0ndg2ndey"
+  - "180.93.1.107:1080:julianaphil957:mdi0ndg2ndey"
+  - "180.93.1.107:1080:limabake95242:mdi0ndg2ndey"
+  - "180.93.1.107:1080:valeriawalk663:mdi0ndg2ndey"
+  - "180.93.1.107:1080:uniformwils4344:mdi0ndg2ndey"
+  - "180.93.1.107:1080:tessaking566:mdi0ndg2ndey"
+  - "180.93.1.107:1080:nadianels2841:mdi0ndg2ndey"
+  - "180.93.1.107:1080:umamoor757:mdi0ndg2ndey"
+  - "180.93.1.107:1080:kiloturn52925:mdi0ndg2ndey"
+  - "180.93.1.107:1080:stellalope72002:mdi0ndg2ndey"
+  - "180.93.1.107:1080:gracemart62812:mdi0ndg2ndey"
+  - "180.93.1.107:1080:umahall946:mdi0ndg2ndey"
+  - "180.93.1.107:1080:quebecmill583:mdi0ndg2ndey"
+  - "180.93.1.107:1080:penelopemitc7176:mdi0ndg2ndey"
+  - "180.93.1.107:1080:tessaalle02608:mdi0ndg2ndey"
+
+# Cài đặt proxy
+settings:
+  timeout: 15           # seconds
+  max_retries: 3        # số lần thử lại khi proxy lỗi
+  rotate_mode: "cycle"  # "cycle" = xoay vòng tuần tự | "random" = ngẫu nhiên
+  ban_threshold: 5      # số lần lỗi tối đa trước khi tạm loại proxy

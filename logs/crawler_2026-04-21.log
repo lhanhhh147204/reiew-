@@ -1,0 +1,2 @@
+2026-04-21 11:19:42.502 | INFO     | utils.logger:setup_logger:95 | Logger khởi tạo | LogDir=C:\Users\lehoa\PyCharmMiscProject\travel_crawler\logs | Level=DEBUG/INFO/ERROR
+2026-04-21 11:21:53.410 | INFO     | utils.logger:setup_logger:95 | Logger khởi tạo | LogDir=C:\Users\lehoa\PyCharmMiscProject\travel_crawler\logs | Level=DEBUG/INFO/ERROR
